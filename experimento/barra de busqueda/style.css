@@ -1,0 +1,11 @@
+#lista{
+    list-style: none;
+    color: rgb(255, 123, 0);
+}
+
+#lista li{
+    border: solid rgb(255, 102, 0) 1px;
+    padding: 10px;
+    background-color: rgb(34, 34, 34);
+    font-family: 'Roboto';
+}

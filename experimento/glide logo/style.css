@@ -1,0 +1,91 @@
+
+
+.cuadro{
+    width: 100%;
+    max-width: 1910px;
+    display: flex;
+    justify-self: center;
+    align-items: center;
+    border: 1px solid black;
+    overflow: scroll;
+    height: 200px;
+    gap: 600px;
+    -webkit-mask: linear-gradient(to left,#0e0d0dc5,#ff5202 10% 90%,rgba(175, 6, 241, 0.863));
+    filter: invert();
+    background-color: white;
+}
+
+.items{
+    height: 50px;
+    width: 10px;
+    animation: Glide 20s infinite linear;
+    width: 50px;
+    height: 50px;
+    transform: translate(-629rem);
+}
+
+@keyframes Glide {
+    
+    to{
+        transform: translateX(2400px);
+    }
+}
+
+
+/* .item2{
+    background-color: rgb(255, 196, 0);
+    height: 50px;
+    width: 50px;
+}  */ 
+
+
+.item1{
+    width: 50px;
+    height: 50px;
+}
+
+.item2{
+    width: 50px;
+    height: 50px;
+}
+.item3{
+    width: 50px;
+    height: 50px;
+}
+.item4{
+    width: 50px;
+    height: 50px;
+
+}
+.item5{
+    width: 50px;
+    height: 50px;
+
+}
+
+.item6{
+    width: 50px;
+    height: 50px;
+
+}
+
+.item7{
+    width: 50px;
+    height: 50px;
+
+}
+
+.item8{
+    width: 50px;
+    height: 50px;
+}
+
+img{
+    height: 90px;
+}
+
+/* .apple{
+    height: 150px;
+    position: relative;
+    bottom: 40px;
+} */

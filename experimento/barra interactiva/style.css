@@ -1,0 +1,30 @@
+@import url(https://fonts.googleapis.com/css?family=Playwrite+IN+Guides:regular);
+
+body{
+    height: 4000px;
+}
+
+.bar{
+    background-color: #f2620f;
+    height: 30px;
+    max-width: 99%;
+    z-index: 2000;;
+    position: fixed;
+    animation: crecer  0.5s alternate linear;
+    animation-timeline: scroll();
+    animation-play-state: running;
+    box-shadow: 0 0 10px #f2620f;
+    text-shadow: 0 0 30px;
+    text-align: center;
+    font-family:'Playwrite IN Guides' ;
+    display: flex;
+    align-items: CENTER;
+    justify-content: CENTER;
+    color: WHITE;
+}
+
+@keyframes crecer {
+    to{
+        width: 100%;
+    }
+}
